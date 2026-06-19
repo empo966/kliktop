@@ -1,0 +1,225 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Swiper demo — Kliktop</title>
+
+  <!-- Swiper CSS from CDN (keeps faster load than @import) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <style>
+/* Your CSS (kept as-is except I removed the @import line and rely on the link above) */
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a0a2e 50%, #0a0a0a 100% );
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 300px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  transition:.4s;
+}
+
+.TContainerSLiTEM h4{
+  font-size:20px;
+  font-family: Montserrat, sans-serif;
+  text-align:center;
+  line-height:1px;
+  margin:20px auto 10px;
+  text-transform: uppercase;
+  color:#0870f6;
+  font-weight:600;
+  transition:.4s;
+  text-shadow: 0 0 20px rgba(8, 112, 246, 0.5);
+}
+
+.TContainerSLiTEM h5{
+  font-size:14px;
+  font-family: Montserrat, sans-serif;
+  text-align:center;
+  line-height:1px;
+  margin:0;
+  text-transform: uppercase;
+  color:#ffffff;
+  font-weight:500;
+  transition:.4s;
+}
+
+.TContainerSLiTEM h4 img{ 
+  width: 20px;
+  display:inline;
+}
+
+.TContainerSLiTEM h5 img{
+  width: 10px;
+  display:inline;
+  margin-top:-2px;
+}
+
+.TContainerSLiTEM:hover div img{
+  transform:translateY(-40px);
+}
+
+.TContainerSLiTEM:hover h4{
+  opacity:1;
+  transform:translateY(-40px);
+  color:#0870f6;
+}
+
+.TContainerSLiTEM:hover h5{
+  opacity:1;
+  transform:translateY(-40px);
+}
+
+.swiper-button-next,.swiper-button-prev {
+    top:5%;
+    color:#0870f6;
+}
+
+.swiper-button-next:after {
+    content: ''; width:30px; height:30px;
+    background-image:url(https://storage.googleapis.com/msgsndr/UTKxQcOgC1KM8MaPnCZU/media/6866ad08c5b220e5c8710729.svg );
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+    filter: brightness(0) saturate(100%) invert(30%) sepia(100%) saturate(3000%) hue-rotate(240deg);
+}
+
+.swiper-button-prev:after {
+    content: ''; width:30px; height:30px;
+    background-image:url(https://storage.googleapis.com/msgsndr/UTKxQcOgC1KM8MaPnCZU/media/6866ad09ec92f4949f02a2cb.svg );
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:center;
+    filter: brightness(0) saturate(100%) invert(30%) sepia(100%) saturate(3000%) hue-rotate(240deg);
+}
+
+.swiper-pagination {
+    position: absolute;
+    text-align: center;
+    transition: .3s opacity;
+    transform: translate3d(0,0,0);
+    z-index: 10;
+}
+
+@media (max-width:768px){
+  .swiper {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .swiper-button-next,.swiper-button-prev {
+      top:5%;
+  }
+
+  .TContainerSLiTEM h4{
+    font-size:16px;
+    margin:10px auto 10px;
+  }
+  
+  .TContainerSLiTEM h5{
+    font-size:12px;
+  }
+
+  .TContainerSLiTEM h4 img{ 
+    width: 12px;
+  }
+
+  .TContainerSLiTEM h5 img{
+    width: 9px;
+  }
+
+  .swiper-button-next:after {
+    content: ''; width:15px; height:15px;
+  }
+
+  .swiper-button-prev:after {
+    content: ''; width:15px; height:15px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Swiper markup -->
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <!-- Example slides: replace images/text with your content -->
+      <div class="swiper-slide">
+        <div class="TContainerSLiTEM">
+          <div><img src="https://picsum.photos/seed/1/300/200" alt="1"></div>
+          <h4>Slide One</h4>
+          <h5>Some subtitle</h5>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="TContainerSLiTEM">
+          <div><img src="https://picsum.photos/seed/2/300/200" alt="2"></div>
+          <h4>Slide Two</h4>
+          <h5>Another subtitle</h5>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="TContainerSLiTEM">
+          <div><img src="https://picsum.photos/seed/3/300/200" alt="3"></div>
+          <h4>Slide Three</h4>
+          <h5>More text</h5>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="TContainerSLiTEM">
+          <div><img src="https://picsum.photos/seed/4/300/200" alt="4"></div>
+          <h4>Slide Four</h4>
+          <h5>More text</h5>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <div class="TContainerSLiTEM">
+          <div><img src="https://picsum.photos/seed/5/300/200" alt="5"></div>
+          <h4>Slide Five</h4>
+          <h5>More text</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- navigation & pagination -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Init -->
+  <script>
+    const swiper = new Swiper('.swiper', {
+      slidesPerView: 'auto',
+      spaceBetween: 20,
+      centeredSlides: true,
+      loop: true,
+      pagination: { el: '.swiper-pagination', clickable: true },
+      navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+      breakpoints: {
+        0: { slidesPerView: 1.2 },
+        480: { slidesPerView: 1.5 },
+        768: { slidesPerView: 2.2 },
+        1024: { slidesPerView: 3 }
+      }
+    });
+  </script>
+</body>
+</html>
